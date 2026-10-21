@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ethan Farris | Operations Leadership, Facilities & Business Operations</title>
+<meta name="description" content="Ethan Farris is an operations leader with experience across commercial facilities, independent business, and production environments.">
+<style>
+:root{
+  --ink:#111827; --muted:#5f6875; --line:#d8dde5; --soft:#f5f7f9;
+  --paper:#ffffff; --navy:#1f3553; --navy2:#294866; --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:Arial,Helvetica,sans-serif;line-height:1.55;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:auto;padding:0 28px}
+header{
+  position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);
+  border-bottom:1px solid var(--line);backdrop-filter:blur(8px)
+}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-weight:700;letter-spacing:.02em;font-size:15px}
+.navlinks{display:flex;gap:25px;font-size:13px;color:#4b5563}
+.navlinks a:hover{color:var(--ink)}
+.hero{padding:94px 0 74px;border-bottom:1px solid var(--line)}
+.eyebrow{
+  font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);
+  margin-bottom:18px
+}
+h1{
+  font-size:clamp(42px,6vw,76px);line-height:1.02;letter-spacing:-.045em;
+  margin:0 0 24px;max-width:940px;font-weight:650
+}
+.hero p{font-size:20px;max-width:790px;color:var(--muted);margin:0 0 34px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{
+  display:inline-block;border:1px solid var(--ink);padding:12px 18px;
+  font-size:13px;font-weight:700;letter-spacing:.01em
+}
+.btn.primary{background:var(--ink);color:white}
+.btn:hover{opacity:.82}
+.proof{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.stat{padding:28px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-size:26px;letter-spacing:-.03em}
+.stat span{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.section{padding:78px 0;border-bottom:1px solid var(--line)}
+.section-head{display:grid;grid-template-columns:1fr 2fr;gap:40px;margin-bottom:38px}
+.section-head h2{margin:0;font-size:30px;letter-spacing:-.03em}
+.section-head p{margin:0;color:var(--muted);max-width:720px}
+.doors{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line)}
+.door{
+  padding:34px;min-height:285px;border-right:1px solid var(--line);
+  cursor:pointer;transition:.18s;background:white
+}
+.door:last-child{border-right:0}
+.door:hover,.door.active{background:var(--soft)}
+.num{font-size:11px;color:#7b8490;letter-spacing:.1em;margin-bottom:52px}
+.door h3{font-size:22px;margin:0 0 12px;letter-spacing:-.02em}
+.door p{font-size:14px;color:var(--muted);margin:0 0 24px}
+.more{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--navy)}
+.detail{display:none;border:1px solid var(--line);border-top:0;padding:38px;background:var(--soft)}
+.detail.show{display:block}
+.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.detail h3{margin-top:0;font-size:24px}
+.detail ul{margin:0;padding-left:18px;color:#4b5563}
+.detail li{margin:8px 0}
+.timeline{border-top:1px solid var(--line)}
+.role{display:grid;grid-template-columns:260px 1fr;gap:42px;padding:36px 0;border-bottom:1px solid var(--line)}
+.role .meta{font-size:13px;color:var(--muted)}
+.role h3{margin:0 0 8px;font-size:21px}
+.role p{margin:0;color:#4b5563;max-width:750px}
+.case{
+  display:grid;grid-template-columns:1fr 1.45fr;gap:0;border:1px solid var(--line)
+}
+.case-left{background:var(--navy);color:white;padding:44px}
+.case-left .eyebrow{color:#c9d6e6}
+.case-left h2{font-size:34px;line-height:1.1;margin:0 0 18px}
+.case-left p{color:#dbe3ec}
+.case-right{padding:44px}
+.case-step{padding:0 0 24px;margin:0 0 24px;border-bottom:1px solid var(--line)}
+.case-step:last-child{border:0;margin:0;padding:0}
+.case-step b{display:block;margin-bottom:6px}
+.case-step span{color:var(--muted);font-size:14px}
+.skills{display:flex;flex-wrap:wrap;gap:8px}
+.skill{border:1px solid var(--line);padding:8px 11px;font-size:12px;background:white}
+footer{padding:42px 0 55px}
+.foot{display:flex;justify-content:space-between;gap:30px;align-items:end}
+.foot h2{margin:0 0 8px;font-size:28px}
+.foot p{margin:0;color:var(--muted)}
+.small{font-size:11px;color:#8a929d;text-align:right}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(260px,.72fr);gap:62px;align-items:center}
+.hero-grid h1{font-size:clamp(42px,5.5vw,72px)}
+.headshot{max-width:350px;justify-self:end;border:1px solid var(--line);overflow:hidden;background:var(--soft)}
+.headshot img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 24%}
+.faq-list{border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;border:0;background:white;text-align:left;padding:24px 4px;display:flex;justify-content:space-between;gap:24px;align-items:center;font:inherit;cursor:pointer;color:var(--ink)}
+.faq-q strong{font-size:18px}.faq-plus{font-size:24px;font-weight:300;color:var(--muted);transition:.18s}
+.faq-a{display:none;padding:0 52px 26px 4px;max-width:900px;color:var(--muted)}
+.faq-item.open .faq-a{display:block}.faq-item.open .faq-plus{transform:rotate(45deg)}
+.faq-a p{margin:0}
+@media(max-width:800px){
+ .hero-grid{grid-template-columns:1fr;gap:38px}.headshot{justify-self:start;max-width:300px}
+ .navlinks{display:none}.hero{padding:66px 0 54px}
+ .proof{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}
+ .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+ .section-head,.detail-grid,.role,.case{grid-template-columns:1fr}
+ .doors{grid-template-columns:1fr}.door{border-right:0;border-bottom:1px solid var(--line)}
+ .door:last-child{border-bottom:0}.num{margin-bottom:24px}.foot{display:block}.small{text-align:left;margin-top:28px}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+   <a class="brand" href="#top">ETHAN FARRIS</a>
+   <nav class="navlinks">
+     <a href="#capabilities">Capabilities</a>
+     <a href="#experience">Experience</a>
+     <a href="#case-study">Case Study</a>
+     <a href="#faq">FAQ</a>
+     <a href="#contact">Contact</a>
+   </nav>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow">Operations Leadership · Facilities & Business Operations · Los Angeles</div>
+   <h1>I build reliable operations around people, facilities, vendors, and systems.</h1>
+   <p>Operations leader with experience across commercial facilities, independent business, and production environments—aligning people, vendors, physical assets, financial performance, workflows, and critical response around reliable execution.</p>
+   <div class="actions">
+    <a class="btn primary" href="#capabilities">View capabilities</a>
+    <a class="btn" href="#experience">View experience</a>
+   </div>
+  </div>
+  <div class="headshot"><img src="farrispfp1.png" alt="Professional headshot of Ethan Farris"></div>
+ </div>
+</section>
+
+<div class="wrap proof">
+ <div class="stat"><b>2</b><span>Primary facilities</span></div>
+ <div class="stat"><b>44</b><span>Operating units</span></div>
+ <div class="stat"><b>≈19K</b><span>Sq. ft. portfolio</span></div>
+ <div class="stat"><b>40+</b><span>Vendor relationships</span></div>
+</div>
+
+<section class="section" id="capabilities">
+ <div class="wrap">
+  <div class="section-head">
+   <h2>Three ways to evaluate my work.</h2>
+   <p>Leadership across people, operational ownership, and scalable systems—focused on keeping complex environments reliable, accountable, and ready to perform.</p>
+  </div>
+
+  <div class="doors">
+   <article class="door" data-target="people">
+    <div class="num">01 / PEOPLE</div>
+    <h3>People Leadership</h3>
+    <p>Staffing, scheduling, training, delegation, client communication, performance expectations, and continuity through vacancies and callouts.</p>
+    <span class="more">Open section →</span>
+   </article>
+   <article class="door" data-target="ownership">
+    <div class="num">02 / OWNERSHIP</div>
+    <h3>Operational Ownership</h3>
+    <p>P&amp;L/FNOI awareness, maintenance prioritization, compliance, incident response, cost control, service recovery, and day-to-day site accountability.</p>
+    <span class="more">Open section →</span>
+   </article>
+   <article class="door" data-target="systems">
+    <div class="num">03 / SCALE</div>
+    <h3>Scale + Systems</h3>
+    <p>Multi-site coverage, CMMS/work-order workflows, vendor ecosystems, SOPs, access protocols, reporting routines, and repeatable operating structure.</p>
+    <span class="more">Open section →</span>
+   </article>
+  </div>
+
+  <div id="people" class="detail">
+   <div class="detail-grid">
+    <div><div class="eyebrow">People Leadership</div><h3>Keeping the operation staffed, trained, and accountable.</h3></div>
+    <ul>
+      <li>Manage staffing, scheduling, callouts, and workforce coverage.</li>
+      <li>Train and delegate recurring facility and operational inspections.</li>
+      <li>Coordinate clients, contractors, technicians, vendors, and internal stakeholders.</li>
+      <li>Maintain operating standards through vacancies, shortages, and changing requirements.</li>
+      <li>Support onboarding, service recovery, and client-facing operational communication.</li>
+    </ul>
+   </div>
+  </div>
+  <div id="ownership" class="detail">
+   <div class="detail-grid">
+    <div><div class="eyebrow">Operational Ownership</div><h3>Making decisions where safety, service, cost, and continuity meet.</h3></div>
+    <ul>
+      <li>Review P&amp;L/FNOI performance and investigate material operating variances.</li>
+      <li>Prioritize facility issues by safety, operational risk, client impact, urgency, and cost.</li>
+      <li>Coordinate corrective maintenance and verify restoration of service.</li>
+      <li>Lead response to infrastructure, utility, security, and life-safety disruptions.</li>
+      <li>Drive facility readiness, compliance, access, and business continuity.</li>
+    </ul>
+   </div>
+  </div>
+  <div id="systems" class="detail">
+   <div class="detail-grid">
+    <div><div class="eyebrow">Scale + Systems</div><h3>Turning recurring work into an operating system.</h3></div>
+    <ul>
+      <li>Direct preventive and corrective maintenance through ServiceChannel.</li>
+      <li>Coordinate a 40+ vendor and contractor ecosystem across core building systems.</li>
+      <li>Build SOPs, access protocols, reporting routines, and standardized workflows.</li>
+      <li>Operate across multiple commercial facilities and provide cross-site coverage.</li>
+      <li>Work across HVAC, plumbing, electrical, fire/life safety, ventilation, access control, and network infrastructure.</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="experience">
+ <div class="wrap">
+  <div class="section-head">
+   <h2>Experience</h2>
+   <p>Experience spanning commercial operations, facilities, independent business, and production—connected by responsibility for people, resources, systems, and outcomes.</p>
+  </div>
+  <div class="timeline">
+   <div class="role">
+    <div class="meta">2025 — PRESENT<br>LOS ANGELES, CA</div>
+    <div>
+     <h3>Operations Manager · Facilities &amp; Multi-Site Operations · CloudKitchens (ATOMS)</h3>
+     <p>Lead day-to-day facilities and operations across two Los Angeles commercial sites encompassing 44 operating units and approximately 19,000 sq. ft. Scope includes P&amp;L/FNOI, maintenance, compliance, staffing, contractors, client readiness, access, and critical incident response.</p>
+    </div>
+   </div>
+   <div class="role">
+    <div class="meta">2018 — PRESENT<br>LOS ANGELES, CA</div>
+    <div>
+     <h3>Director of Operations · E-SWERVE PRODUCTIONS</h3>
+     <p>Direct business and production operations, including project budgets, contracts, vendor sourcing, staffing, procurement, scheduling, logistics, facilities/venue coordination, and repeatable operating workflows.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="case-study">
+ <div class="wrap">
+  <div class="case">
+   <div class="case-left">
+    <div class="eyebrow">Selected Case Study</div>
+    <h2>Operational continuity during a client-impacting facility emergency.</h2>
+    <p>A concise example of how I work when safety, revenue, client communication, and facility response collide.</p>
+   </div>
+   <div class="case-right">
+    <div class="case-step"><b>Situation</b><span>An unexpected facility/environmental issue threatened safe cooler access, product availability, and scheduled client catering activity.</span></div>
+    <div class="case-step"><b>Response</b><span>Restricted unsafe access, coordinated the response, developed a product relocation plan, and maintained clear client communication while the issue was being resolved.</span></div>
+    <div class="case-step"><b>Outcome</b><span>Necessary product was moved so orders could continue; the client district leader later recognized the response for helping prevent lost revenue.</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="wrap">
+  <div class="section-head">
+   <h2>Systems &amp; operating environment</h2>
+   <p>Systems and technical environments I manage through operational oversight, maintenance coordination, vendor partnerships, risk prioritization, and service continuity.</p>
+  </div>
+  <div class="skills">
+   <span class="skill">ServiceChannel / CMMS</span><span class="skill">Workday</span>
+   <span class="skill">OpenPath / Access Control</span><span class="skill">Ubiquiti / Network Infrastructure</span>
+   <span class="skill">HVAC</span><span class="skill">Plumbing</span><span class="skill">Electrical</span>
+   <span class="skill">Fire / Life Safety</span><span class="skill">Hood / Ansul</span>
+   <span class="skill">MAU / KEF / Exhaust</span><span class="skill">Water Heaters</span>
+   <span class="skill">FOG Systems</span><span class="skill">Vendor Dispatch</span>
+   <span class="skill">Maintenance Triage</span><span class="skill">SOP Development</span>
+  </div>
+ </div>
+</section>
+</main>
+
+<section class="section" id="faq"><div class="wrap">
+<div class="section-head"><h2>Frequently asked</h2><p>More context on how I lead, how I approach unfamiliar systems, and how my background translates across operating environments.</p></div>
+<div class="faq-list"><div class="faq-item"><button class="faq-q" type="button"><strong>Tell us about yourself.</strong><span class="faq-plus">+</span></button><div class="faq-a"><p>My background started at the intersection of arts and education. I later became interested in the business infrastructure behind the arts, which led to graduate study in music business and independent entrepreneurship. Entrepreneurship taught me ownership: when you run your own operation, there is nobody above you to hand the problem to. I moved into corporate operations to gain exposure to larger, scalable systems, and that work expanded into facilities, vendors, staffing, compliance, financial performance, and business continuity.</p></div></div><div class="faq-item"><button class="faq-q" type="button"><strong>Why are you open to moving now?</strong><span class="faq-plus">+</span></button><div class="faq-a"><p>I have grown quickly in my current environment and taken on increasingly broad operational responsibility. I am now looking for the next level of ownership: a mature organization where I can manage larger systems, develop repeatable processes, build capability in other people, and be accountable for outcomes over a longer horizon.</p></div></div><div class="faq-item"><button class="faq-q" type="button"><strong>How did you get into operations?</strong><span class="faq-plus">+</span></button><div class="faq-a"><p>Operations developed naturally out of running an independent business. Projects required budgets, contracts, contractors, purchasing, schedules, logistics, quality control, and delivery. I eventually realized that the operating system behind the work was itself one of my strongest areas. Corporate operations gave me the opportunity to apply that thinking inside larger organizations with more stakeholders, controls, approvals, and physical infrastructure.</p></div></div><div class="faq-item"><button class="faq-q" type="button"><strong>How did you get into facilities?</strong><span class="faq-plus">+</span></button><div class="faq-a"><p>Facilities became an extension of operations once the systems I was responsible for became physical. Keeping an operation running meant understanding site conditions, documenting issues, prioritizing risk, coordinating vendors, managing work orders, verifying repairs, maintaining compliance, and connecting maintenance decisions to cost and business continuity.</p></div></div><div class="faq-item"><button class="faq-q" type="button"><strong>What does ownership mean to you?</strong><span class="faq-plus">+</span></button><div class="faq-a"><p>Ownership means accountability for the outcome. It does not mean personally performing every task. At scale, ownership means understanding the system well enough to identify the real constraint, putting the right people and resources against it, establishing clear responsibility, monitoring the result, and building a process that can continue to function without constant intervention from its creator.</p></div></div><div class="faq-item"><button class="faq-q" type="button"><strong>What kinds of outcomes do you take ownership of?</strong><span class="faq-plus">+</span></button><div class="faq-a"><p>I am strongest with outcomes that cross multiple functions and require someone to keep the entire chain closed. I establish the objective, understand stakeholders and constraints, create visibility around the work, coordinate the necessary resources, communicate exceptions early, and stay attached to the outcome until it is actually complete.</p></div></div><div class="faq-item"><button class="faq-q" type="button"><strong>How do you approach a messy or unfamiliar operation?</strong><span class="faq-plus">+</span></button><div class="faq-a"><p>I start by observing the current operating model before assuming it needs to be replaced. I validate what is working, identify actual gaps and immediate risks, preserve useful systems, and improve selectively. From there I document the process, clarify ownership, train the people who operate it, measure the result, and continue improving once the new operating level is stable.</p></div></div><div class="faq-item"><button class="faq-q" type="button"><strong>How do you work with vendors and technical specialists?</strong><span class="faq-plus">+</span></button><div class="faq-a"><p>I do not assume operational ownership means being the technical specialist in every discipline. My responsibility is to understand the objective, symptoms, history, risk, cost, and downstream impact well enough to ask useful questions and make sound operating decisions. Technician findings, vendor recommendations, manufacturer guidance, site observations, and documented history become inputs into those decisions.</p></div></div><div class="faq-item"><button class="faq-q" type="button"><strong>How does your arts and education background translate to operations?</strong><span class="faq-plus">+</span></button><div class="faq-a"><p>Arts and education gave me early experience communicating across different personalities, teaching complex ideas, coordinating groups, working toward deadlines, and maintaining standards. Entrepreneurship added commercial accountability, and corporate facilities added physical, financial, and compliance consequences. The combination helps me translate the same operating objective for employees, clients, vendors, technicians, leadership, and other stakeholders.</p></div></div><div class="faq-item"><button class="faq-q" type="button"><strong>What is a development area for you?</strong><span class="faq-plus">+</span></button><div class="faq-a"><p>When I build a system that is working well, my instinct is to protect its clarity and consistency. I have had to become more deliberate about distinguishing between changes that create unnecessary churn and changes that reflect a legitimate new business requirement. That has made me better at preserving the underlying control while adapting the process around it.</p></div></div></div></div></section>
+<footer id="contact">
+ <div class="wrap foot">
+  <div>
+   <div class="eyebrow">Professional Contact</div>
+   <h2>Ethan Farris</h2>
+   <p>Operations Leadership · Facilities · Business Operations · Los Angeles</p>
+   <p style="margin-top:14px">
+    <a href="tel:+12132755570">213-275-5570</a>
+    &nbsp;·&nbsp;
+    <a href="mailto:ethanbfarris@gmail.com">ethanbfarris@gmail.com</a>
+   </p>
+  </div>
+ </div>
+</footer>
+
+<script>
+const doors=[...document.querySelectorAll('.door')];
+const details=[...document.querySelectorAll('.detail')];
+doors.forEach(d=>d.addEventListener('click',()=>{
+ const id=d.dataset.target;
+ const was=d.classList.contains('active');
+ doors.forEach(x=>x.classList.remove('active'));
+ details.forEach(x=>x.classList.remove('show'));
+ if(!was){
+   d.classList.add('active');
+   document.getElementById(id).classList.add('show');
+   setTimeout(()=>document.getElementById(id).scrollIntoView({behavior:'smooth',block:'nearest'}),50);
+ }
+}));
+document.querySelectorAll('.faq-q').forEach(q=>q.addEventListener('click',()=>q.closest('.faq-item').classList.toggle('open')));
+</script>
+</body>
+</html>
